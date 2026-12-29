@@ -1,0 +1,58 @@
+{
+  "model_file": "C:\\Users\\janakiraman\\OneDrive\\Desktop\\python project\\RF_fingerprinting\\models\\device_A_rf_feature_ranges.joblib",
+  "feature_file": "C:\\Users\\janakiraman\\OneDrive\\Desktop\\python project\\RF_fingerprinting\\data\\features\\A_features_final.csv",
+  "evaluation_file": "C:\\Users\\janakiraman\\OneDrive\\Desktop\\python project\\RF_fingerprinting\\results\\feature_range_evaluation.csv",
+  "removed_nonfinite_rows": 0,
+  "quality_rejected_rows": 8,
+  "quality_passed_rows": 138,
+  "split_results": {
+    "TRAIN": {
+      "accepted": 83,
+      "total": 83,
+      "acceptance_percent": 100.0
+    },
+    "TUNE": {
+      "accepted": 27,
+      "total": 27,
+      "acceptance_percent": 100.0
+    },
+    "TEST": {
+      "accepted": 28,
+      "total": 28,
+      "acceptance_percent": 100.0
+    }
+  },
+  "ranges": {
+    "Amplitude_Variation": {
+      "training_min": 0.1236343085765838,
+      "training_max": 0.1281894147396087,
+      "training_span": 0.004555106163024902,
+      "calibration_margin": 0.00022775530815124514,
+      "lower": 0.12340655326843256,
+      "upper": 0.12841717004775996,
+      "tuning_min": 0.1238854750990867,
+      "tuning_max": 0.1278407275676727
+    },
+    "Phase_Variation": {
+      "training_min": 0.2433020131617663,
+      "training_max": 0.3035614836222676,
+      "training_span": 0.060259470460501285,
+      "calibration_margin": 0.0030129735230250646,
+      "lower": 0.23969532647623873,
+      "upper": 0.31236321020993035,
+      "tuning_min": 0.2427082999992638,
+      "tuning_max": 0.3093502366869053
+    },
+    "IQ_Gain_Imbalance": {
+      "training_min": 0.0143568441271781,
+      "training_max": 0.0277698040008544,
+      "training_span": 0.013412959873676298,
+      "calibration_margin": 0.0006706479936838149,
+      "lower": 0.013686196133494285,
+      "upper": 0.028656861558556516,
+      "tuning_min": 0.0196263808757066,
+      "tuning_max": 0.0279862135648727
+    }
+  },
+  "warning": "Training and tuning contain genuine Dev A only. Unknown-device false-acceptance performance is unmeasured."
+}
